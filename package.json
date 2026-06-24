@@ -1,1 +1,31 @@
-{"name":"mindforge","private":true,"scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"react":"^19.0.0","react-dom":"^19.0.0","lucide-react":"^0.460.0"},"devDependencies":{"vite":"^6.0.0","@vitejs/plugin-react":"^4.3.4","tailwindcss":"^4.0.0","@tailwindcss/vite":"^4.0.0"}}
+{
+  "name": "mindforge",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "compile": "forge build --contracts contracts",
+    "deploy:testnet": "forge script contracts/script/DeployINFT.s.sol --rpc-url zero_g_testnet --broadcast --verify",
+    "deploy:mainnet": "forge script contracts/script/DeployINFT.s.sol --rpc-url zero_g_mainnet --broadcast --verify"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.0.0",
+    "lucide-react": "^0.460.0",
+    "recharts": "^2.12.0",
+    "wagmi": "^2.12.0",
+    "viem": "^2.13.0",
+    "@tanstack/react-query": "^5.56.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "typescript": "^5.6.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

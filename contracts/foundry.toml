@@ -1,0 +1,12 @@
+[profile.default]
+src = "."
+out = "out"
+libs = "lib"
+solc = "0.8.20"
+
+[rpc_endpoints]
+zero_g_testnet = "https://evmrpc-testnet.0g.ai"
+zero_g_mainnet = "https://evmrpc.0g.ai"
+
+[etherscan]
+zero_g_testnet = { key = "", url = "https://chainscan-galileo.0g.ai/api" }
